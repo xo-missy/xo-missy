@@ -47,13 +47,6 @@ Stay tuned for:
 
 ---
 
-## 📈 GitHub Stats  
-
-![Marylyn's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=default)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=default)
-
----
 
 ## 🌷 Currently Working On  
 
