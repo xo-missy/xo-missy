@@ -58,7 +58,7 @@ Stay tuned for:
 
 ## 🤍 Let’s Connect  
 
-📫 Email: your-email@example.com  
+📫 Email: oladipomarylyn23@gmail.com
 🌸 Portfolio: Coming Soon  
 💼 LinkedIn: Coming Soon  
 
