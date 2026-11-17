@@ -59,7 +59,7 @@ Stay tuned for:
 ## 🤍 Let’s Connect  
 
 📫 Email: oladipomarylyn23@gmail.com
-🌸 Portfolio: Coming Soon  
+🌸 Portfolio: https://profile-ten-brown.vercel.app/ 
 💼 LinkedIn: Coming Soon  
 
 ---
